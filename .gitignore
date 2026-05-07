@@ -1,0 +1,20 @@
+.idea/
+.DS_Store
+.env
+
+# Laravel
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/.env.testing
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/framework/testing/*
+backend/bootstrap/cache/*.php
+backend/public/build/
+backend/public/hot
+backend/public/storage
+backend/.phpunit.result.cache
+backend/.phpunit.cache/
